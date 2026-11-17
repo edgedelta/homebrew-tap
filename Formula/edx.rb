@@ -5,21 +5,21 @@
 class Edx < Formula
   desc "Edge Delta command-line interface"
   homepage "https://github.com/edgedelta/edx"
-  version "0.27.0"
+  version "0.28.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/edgedelta/edx/releases/download/v0.27.0/edx_0.27.0_Darwin_x86_64.tar.gz"
-      sha256 "32058ca13ab485eeca9026425cde12841ff417dbc23dc1c89499315a2e418e95"
+      url "https://github.com/edgedelta/edx/releases/download/v0.28.0/edx_0.28.0_Darwin_x86_64.tar.gz"
+      sha256 "c752fcd607634342b363443e8950a79f7c8a1e23d773e7df3da1e01cbf042aad"
 
       define_method(:install) do
         bin.install "edx"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/edgedelta/edx/releases/download/v0.27.0/edx_0.27.0_Darwin_arm64.tar.gz"
-      sha256 "a86583dfaf79714f796cebdc2a0d3dd9f013648db31cc4eed1c288e6327c0627"
+      url "https://github.com/edgedelta/edx/releases/download/v0.28.0/edx_0.28.0_Darwin_arm64.tar.gz"
+      sha256 "46ae14d7e46b607b66b01cf43459a7931e9957cdc5b9185d6ce2405144ebb038"
 
       define_method(:install) do
         bin.install "edx"
@@ -29,15 +29,15 @@ class Edx < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/edgedelta/edx/releases/download/v0.27.0/edx_0.27.0_Linux_x86_64.tar.gz"
-      sha256 "603c7bef5ac60d81e07b2769e4ed479e3c536e714638772a5fb94a98d046613e"
+      url "https://github.com/edgedelta/edx/releases/download/v0.28.0/edx_0.28.0_Linux_x86_64.tar.gz"
+      sha256 "55fda136f4664a500c6e511d0cdfd4ea345b7369ade16928b621b2f1bfe6112a"
       define_method(:install) do
         bin.install "edx"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/edgedelta/edx/releases/download/v0.27.0/edx_0.27.0_Linux_arm64.tar.gz"
-      sha256 "5148c608a8ea6aef57b55a6d702fb190557ad53b2e937e51b953441b1c1dc123"
+      url "https://github.com/edgedelta/edx/releases/download/v0.28.0/edx_0.28.0_Linux_arm64.tar.gz"
+      sha256 "464676312f1c37d5cc5ace122e66765353a9f28a24934ec334816233887a5649"
       define_method(:install) do
         bin.install "edx"
       end
